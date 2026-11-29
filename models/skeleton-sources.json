@@ -447,7 +447,7 @@
     "bp": "BP22462",
     "fma": "FMA8329",
     "sha256": "8579345813434c27a5575dc6fb3055e7b93a43c028b518f01ef10053cf7372be",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 6795
   },
   {
@@ -458,7 +458,7 @@
     "bp": "BP23684",
     "fma": "FMA8310",
     "sha256": "2fce674e4ab849da6c60fbeba69330ab2708c47b2dfeb7e63bcf31d8f0b8cd71",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4211
   },
   {
@@ -469,7 +469,7 @@
     "bp": "BP22277",
     "fma": "FMA8532",
     "sha256": "a319bfed8a58a63a92b21360115816ea9d4d088a8e089ad67608db0f6ddd8ce7",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 2435
   },
   {
@@ -502,7 +502,7 @@
     "bp": "BP21380",
     "fma": "FMA8112",
     "sha256": "46de52741e3407a108c40a584714afc0aa6201818ea4dab0fe162583d3c4bbcb",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 594
   },
   {
@@ -535,7 +535,7 @@
     "bp": "BP22285",
     "fma": "FMA8093",
     "sha256": "134ed1994bcf99a0827baca7e4548b952ede8cebcd9c32ff9bba83694fe2af82",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4912
   },
   {
@@ -546,7 +546,7 @@
     "bp": "BP21373",
     "fma": "FMA8005",
     "sha256": "5ae7390557de025f0be9a3044664d2996e442013688e27dfc18e323001eb32fb",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 418
   },
   {
@@ -601,7 +601,7 @@
     "bp": "BP22221",
     "fma": "FMA7987",
     "sha256": "6a19fc2a31580adbe8186e7df47dce050ee28ecd1ac61c0f4f594e764a3c794f",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1641
   },
   {
@@ -634,7 +634,7 @@
     "bp": "BP22751",
     "fma": "FMA8167",
     "sha256": "9b35ba20fb4eb7f2e9f71cb71b1d3fa0bce4fa132106b9186bf624f8993d7154",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 371
   },
   {
@@ -667,7 +667,7 @@
     "bp": "BP22488",
     "fma": "FMA8148",
     "sha256": "62f81d0f6e799c759d048b0d7e4e6ea0ccf59eebc76deb8c5f4f4b93ebe56c7a",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4445
   },
   {
@@ -832,7 +832,7 @@
     "bp": "BP22484",
     "fma": "FMA8410",
     "sha256": "3fd162a897326bac9f391b159e10139ecdd1b1900ce989661172817b88ed8eea",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 5034
   },
   {
@@ -843,7 +843,7 @@
     "bp": "BP22343",
     "fma": "FMA8391",
     "sha256": "a85a2feb2b1adf0d40c64daf505cce78277c3f0998df00dcaded3b58d7c35d46",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 3805
   },
   {
@@ -931,7 +931,7 @@
     "bp": "BP22752",
     "fma": "FMA8031",
     "sha256": "33ec240cf5e4f5dd11a5ee3b19ce2d026baa207650729be12134852a64b6a732",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 330
   },
   {
@@ -986,7 +986,7 @@
     "bp": "BP22527",
     "fma": "FMA8012",
     "sha256": "6451db218e0d23b4f32350cb1704c5c6f4cc891826d25109368c685cd4ebd62a",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 2862
   },
   {
@@ -1019,7 +1019,7 @@
     "bp": "BP22753",
     "fma": "FMA8275",
     "sha256": "80a1b623c7d3805f51d141d783bc148f3e1a216b77620a2953ca940c00784528",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1367
   },
   {
@@ -1030,7 +1030,7 @@
     "bp": "BP22332",
     "fma": "FMA8256",
     "sha256": "1cf8ddde6c1e25053e0d96d140abca16e21ca44004ea254bde2b74aec1bbd28c",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 5054
   },
   {
@@ -1041,7 +1041,7 @@
     "bp": "BP21377",
     "fma": "FMA8221",
     "sha256": "53dfca2e5124c10f68f68cc4b2ef01c4edebc3124a5ed61fe06d46befa28ab68",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 815
   },
   {
@@ -1052,7 +1052,7 @@
     "bp": "BP22298",
     "fma": "FMA8202",
     "sha256": "4a9e0c4b951c18cad19c92f8e1d6bf900294e33e3197df0bf3ee470d5f740b03",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 5172
   },
   {
@@ -1085,7 +1085,7 @@
     "bp": "BP22463",
     "fma": "FMA8491",
     "sha256": "2de810fb46622f4caf916860533c97579162c0f960a495f9eba7fae2fcf3d268",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4200
   },
   {
@@ -1096,7 +1096,7 @@
     "bp": "BP23877",
     "fma": "FMA8472",
     "sha256": "38da43831695ce20a30e75bfea67ef8b30d6d809acc06047e43cc669735764e9",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 3419
   },
   {
@@ -1107,7 +1107,7 @@
     "bp": "BP22750",
     "fma": "FMA8058",
     "sha256": "bf21ca805673e90d2fa277bd369b1f9b427de0ad7aa8291144ec7248b3b689fe",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 328
   },
   {
@@ -1140,7 +1140,7 @@
     "bp": "BP22294",
     "fma": "FMA8039",
     "sha256": "8690da802ef43712bb17dcbb35e33d7b210ebbfd365297b8516fee9fb07ab008",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 3637
   },
   {
@@ -1195,7 +1195,7 @@
     "bp": "BP22319",
     "fma": "FMA8534",
     "sha256": "6a67f81f9442f9ab46f685d0835904410a4e2d314d95258014a512374008da04",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1411
   },
   {
@@ -1778,7 +1778,7 @@
     "bp": "BP21439",
     "fma": "FMA8302",
     "sha256": "37e3c0c6c44db5b090699686fb67d60c46cca57678b5f111773043edf24da873",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1351
   },
   {
@@ -1789,7 +1789,7 @@
     "bp": "BP23993",
     "fma": "FMA8283",
     "sha256": "09b796b3987bd982a0d0bd986b7fd2bc6512ac88a96c83fd041b0c13cbf12674",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4199
   },
   {
@@ -1800,7 +1800,7 @@
     "bp": "BP22303",
     "fma": "FMA8531",
     "sha256": "29bf864f0504b20c290aa48abd9d655a6a8e5a563c1f80495c7ba2be16576ec1",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 2437
   },
   {
@@ -1833,7 +1833,7 @@
     "bp": "BP21376",
     "fma": "FMA8070",
     "sha256": "7d6a9cf8835d7d58e44c1029b27612432786c258e77abe5b629e01627c5abb4f",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 652
   },
   {
@@ -1866,7 +1866,7 @@
     "bp": "BP22307",
     "fma": "FMA8066",
     "sha256": "7375d50a05530a18c1b5684886d470c1799253b4cceffbcc93c0248545b3c8fc",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4910
   },
   {
@@ -1877,7 +1877,7 @@
     "bp": "BP21366",
     "fma": "FMA7875",
     "sha256": "5c8d82a785fb34d753164a0d3f5368c82c84f06821d2e3e29bbe22080d2caf33",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 436
   },
   {
@@ -1932,7 +1932,7 @@
     "bp": "BP22293",
     "fma": "FMA7857",
     "sha256": "ea7d23529b902df78aa02faa1ced1929477c06f49ee941e4b2aae668330251ae",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1642
   },
   {
@@ -1965,7 +1965,7 @@
     "bp": "BP21410",
     "fma": "FMA7976",
     "sha256": "2e6f362cb2e2541cdd379e2d7286f5719c666e1d204076c302719b13978034ad",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 391
   },
   {
@@ -1998,7 +1998,7 @@
     "bp": "BP22336",
     "fma": "FMA7957",
     "sha256": "bedef7dd347f8668a2fd4de79d571cebad8a6cb306e179297ac9fa8aa5529fd3",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 4435
   },
   {
@@ -2163,7 +2163,7 @@
     "bp": "BP21430",
     "fma": "FMA8383",
     "sha256": "421396b89396541acf22d0bd0a30a884ef4e2e852f403c704b6b39aab2ffb511",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1067
   },
   {
@@ -2174,7 +2174,7 @@
     "bp": "BP23888",
     "fma": "FMA8364",
     "sha256": "d9195a65a4ef628ce51c0f47ecaf76a3347ce195a5947bd888e5524ff9754456",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 3808
   },
   {
@@ -2262,7 +2262,7 @@
     "bp": "BP21383",
     "fma": "FMA7886",
     "sha256": "98f173ff6aa109c173cf9401fe2843cce125fbe4c37dec3cdca20b51084d94d5",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 383
   },
   {
@@ -2317,7 +2317,7 @@
     "bp": "BP22251",
     "fma": "FMA7882",
     "sha256": "c3c4acf9bf84f4b6bcde4dbf215c750da1f5c5cc68ab42e6c8b6693b11ea2fce",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 2861
   },
   {
@@ -2350,7 +2350,7 @@
     "bp": "BP21381",
     "fma": "FMA8248",
     "sha256": "62db8ee22c64127930c5c3451dcd841267d49ff8add3294f10d7a9dad9ea5b84",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1538
   },
   {
@@ -2361,7 +2361,7 @@
     "bp": "BP22330",
     "fma": "FMA8229",
     "sha256": "b91e96dcb05423c614bec2e1a9309e2097dc3f4bee97248c894c04311b4632e7",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 5058
   },
   {
@@ -2372,7 +2372,7 @@
     "bp": "BP22071",
     "fma": "FMA8194",
     "sha256": "21254bf943da0b309de0f6719cbf1c09539a65545a5e706b068f1261452bcf84",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 971
   },
   {
@@ -2383,7 +2383,7 @@
     "bp": "BP22272",
     "fma": "FMA8175",
     "sha256": "00c82e5fe46f58567578dd66ff98a570b8495ce1bef7f26392bdc201d84b3cc0",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 5168
   },
   {
@@ -2416,7 +2416,7 @@
     "bp": "BP21440",
     "fma": "FMA8464",
     "sha256": "db3fd2a54736116c611ec9608533607e95bab0be4bbef221d4c9237000175604",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 836
   },
   {
@@ -2427,7 +2427,7 @@
     "bp": "BP22326",
     "fma": "FMA8445",
     "sha256": "ad4dccb79323905d88a155253ddae8fb276fe0ab6302cd856530d08baafbdf82",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 3415
   },
   {
@@ -2438,7 +2438,7 @@
     "bp": "BP21360",
     "fma": "FMA7913",
     "sha256": "fce39adfab01b0619df6143fc03da771e7be9e0dc2d253a0402784dead4679b1",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 386
   },
   {
@@ -2471,7 +2471,7 @@
     "bp": "BP22334",
     "fma": "FMA7909",
     "sha256": "e14e8eaaf3eaba8dc7c214dd8224ace97df68f56d31beb989e867076bc5c6096",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 3634
   },
   {
@@ -2526,7 +2526,7 @@
     "bp": "BP22528",
     "fma": "FMA8533",
     "sha256": "136feff5b7a8a596c7a2b62bea426aaf6389a3da944a71a71790a4c2691ecfd8",
-    "lesson": "",
+    "lesson": "lessons/17-ribs.html",
     "vertices": 1412
   },
   {
