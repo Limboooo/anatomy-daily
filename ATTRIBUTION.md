@@ -39,7 +39,7 @@
 | 左肩胛骨 | FJ3279 | BP23279 | FMA13396 | Left scapula | `87cebf8702718e03dd10afbee87a50abce47139802ff305c749b33f40d451fda` |
 | 左肱骨 | FJ6373 | BP24066 | FMA23131 | Left humerus | `fe3987aa1ce56130acc913ef5b7299000ae56ffa6d3f35e0e0c0b205ab457efe` |
 
-全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。
+全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。7 节颈椎（寰椎、枢椎和第 3 到第 7 颈椎）、12 节胸椎、5 节腰椎和骶骨，点下去进入第 18 课。没有单独的尾骨网格，所以点不到尾骨。锁骨和肩胛骨仍进入各自的课。胸骨、肋骨、肋软骨和其他骨头的点击不变。
 
 同一块骨头若有两份重叠的 FJ，保留编号较大的那份，和锁骨课选用 FJ6347 而不是较早的 FJ3237 是同一条规则。有几份较新的右侧指骨、趾骨文件重心落在身体左侧，已丢掉，留下位于右侧的那份。左髋骨用较新的骨性部分 FJ6398（FMA236884），不再叠上较早的 FJ3288。
 
@@ -71,6 +71,14 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 18 课脊柱总览同样使用这一来源。位置图是全身正面与左侧面官方静帧，红色标出可渲染父级 FMA13478 vertebral column，覆在骨架（FMA5018）上。FMA9914 vertebra 不含骶骨，故未用。官方 parts list 没有单独的尾骨条目，FMA13478 的渲染已经含骶骨及下端。正面张口处见到的红色是寰椎和枢椎前份，不是下颌骨被涂红。中文标注为本课所加：
+
+- `media/spine-locator.png`：正面与左侧面并排
+- `media/spine-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/spine-rotate-closeup.mp4`：脊柱特写旋转（特写中骨架 FMA5018 半透明，且不计入包围盒），已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +91,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray111](https://commons.wikimedia.org/wiki/File:Gray_111_-_Vertebral_column.png) 脊柱侧面观：7 块颈椎、12 块胸椎、5 块腰椎，以及骶骨和尾骨，并标出寰椎、枢椎、第 1 胸椎和第 1 腰椎。维基共享资源现用文件名是 `Gray 111 - Vertebral column.png`，与旧文件名 Gray111.png 是同一张公有领域图版
+- [Gray82](https://commons.wikimedia.org/wiki/File:Gray82.png) 一块典型胸椎的上面观，可见椎体、椎弓、椎孔、横突和上关节突
 
 ## 页面上的三维查看器
 

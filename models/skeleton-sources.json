@@ -7,7 +7,7 @@
     "bp": "BP23663",
     "fma": "FMA12519",
     "sha256": "d291173838e43ac59ee01a14764a2d0a2ec37db4fa9db42084a8d57781df1c8c",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1391
   },
   {
@@ -18,7 +18,7 @@
     "bp": "BP23565",
     "fma": "FMA12520",
     "sha256": "a98a71c6b74564776f690ef5a295003670e9540d01ac81b7456c65c899009498",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1536
   },
   {
@@ -260,7 +260,7 @@
     "bp": "BP23727",
     "fma": "FMA9991",
     "sha256": "3f4f6575d9392332f5a8e04efdc2e1525fdd5d3ac1c3dac6b2f5f540d9833dad",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1392
   },
   {
@@ -271,7 +271,7 @@
     "bp": "BP23648",
     "fma": "FMA10059",
     "sha256": "f1734b5a82b3134f392b770255947569b8fb7fcefd152846a1102e7fa3c7b543",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1593
   },
   {
@@ -293,7 +293,7 @@
     "bp": "BP23524",
     "fma": "FMA12523",
     "sha256": "b5e0cb9386110c82189b036d56d8be640a29c7f56fa88cf922bce80c93a33825",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1539
   },
   {
@@ -304,7 +304,7 @@
     "bp": "BP23617",
     "fma": "FMA13076",
     "sha256": "91a45192b217738af6e18cd979907d858b8dc5ae30831c3d0edcc7c83bf112b0",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 2115
   },
   {
@@ -315,7 +315,7 @@
     "bp": "BP23466",
     "fma": "FMA9922",
     "sha256": "2a06234c1a3837b3b643f0dd3af11843c85f6bd2a8ed29a011da31fea08d0682",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1321
   },
   {
@@ -326,7 +326,7 @@
     "bp": "BP23647",
     "fma": "FMA13072",
     "sha256": "3d5c43595140cf7e17d3698ec8d03568cacfeb6352b82d9cf2ed3a6ab097868f",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1682
   },
   {
@@ -337,7 +337,7 @@
     "bp": "BP23701",
     "fma": "FMA9165",
     "sha256": "decdbc71af9e3ed2ec870ec51cb13074293ad95365e11d51a0429fcde4e7be86",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1078
   },
   {
@@ -348,7 +348,7 @@
     "bp": "BP23757",
     "fma": "FMA12522",
     "sha256": "8a211a85a55ca6ed0466a7ff9505656f80677b8c3fdaf133026b750974089111",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1469
   },
   {
@@ -359,7 +359,7 @@
     "bp": "BP23680",
     "fma": "FMA13075",
     "sha256": "819bc08eef893a233a1292d76e9ba3c8d12151097526bca0624935dd10a95808",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1968
   },
   {
@@ -370,7 +370,7 @@
     "bp": "BP23564",
     "fma": "FMA9248",
     "sha256": "6b6d555c6132b5dd673e9b702a76574f2869462aace2bb3892cd8e38387ce0dc",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1210
   },
   {
@@ -1481,7 +1481,7 @@
     "bp": "BP23429",
     "fma": "FMA10014",
     "sha256": "41be91d8fd03e9894d868be28e931c66f5d805764bf143f91e8f8990c5784d15",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1443
   },
   {
@@ -2592,7 +2592,7 @@
     "bp": "BP22840",
     "fma": "FMA16202",
     "sha256": "0eecd1b0e4ba5a249742741af529ed8d27f64400adf4bd1688a13ce6e8146ddb",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 5251
   },
   {
@@ -2603,7 +2603,7 @@
     "bp": "BP23671",
     "fma": "FMA13073",
     "sha256": "f754ca81497dbf3d52a96d4243c74c692c6d3b4a5027db4d950bf6934e5a728a",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1875
   },
   {
@@ -2614,7 +2614,7 @@
     "bp": "BP23621",
     "fma": "FMA9187",
     "sha256": "a80babd2d3d511869c791607dad70939daf0ea8974f28a0a0c37278a94a832b9",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1161
   },
   {
@@ -2669,7 +2669,7 @@
     "bp": "BP23626",
     "fma": "FMA12525",
     "sha256": "20df76505e5d21ad9eac99e1dd241576a4411a3fa0d2c1d3dda7aa69a9f79f32",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1324
   },
   {
@@ -2680,7 +2680,7 @@
     "bp": "BP23615",
     "fma": "FMA9968",
     "sha256": "9f20e518e1a27a7c4be01a829bef7afda1a032cedf45c0fe165539a7df2edc8e",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1478
   },
   {
@@ -2691,7 +2691,7 @@
     "bp": "BP24077",
     "fma": "FMA12524",
     "sha256": "ca1c7507951b7a16bbd4286492391af0a4f60c8f07fb59a876f6526853ce9f60",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1498
   },
   {
@@ -2702,7 +2702,7 @@
     "bp": "BP24088",
     "fma": "FMA9945",
     "sha256": "082ac32fee22c34609758a61d58227d7dcd84220bf4264f8f110f64f2ebb3992",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1353
   },
   {
@@ -2724,7 +2724,7 @@
     "bp": "BP23555",
     "fma": "FMA10037",
     "sha256": "b8322a72a3fc0e720e22fdbbdc81f04adaaa12a7ce5a11b76013e6f6e0e974c7",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1584
   },
   {
@@ -2735,7 +2735,7 @@
     "bp": "BP23693",
     "fma": "FMA12521",
     "sha256": "1fc32d22fd860e4fab228e2063a8a167ea2e85b14ad7570ac5c3a1d693df67e3",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1323
   },
   {
@@ -2746,7 +2746,7 @@
     "bp": "BP23454",
     "fma": "FMA13074",
     "sha256": "eefd71864836c9138d817d757932c987f94b0aff72fd825d92153052d4bf25b4",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1849
   },
   {
@@ -2757,7 +2757,7 @@
     "bp": "BP23513",
     "fma": "FMA9209",
     "sha256": "8e53609cdd7c5a49a1cbb9abd5e97a43e0a21a16708dcb71f085555010d190f8",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1175
   },
   {
@@ -2768,7 +2768,7 @@
     "bp": "BP23373",
     "fma": "FMA10081",
     "sha256": "396f459937f9afd71ee42ed17cad6b989842c6ec072a1401dc184bc292a0d68d",
-    "lesson": "",
+    "lesson": "lessons/18-spine-overview.html",
     "vertices": 1593
   },
   {
