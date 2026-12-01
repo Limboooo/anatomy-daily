@@ -333,6 +333,14 @@ def lesson_for(name: str) -> str:
         return "lessons/01-clavicle.html"
     if re.search(r"\bscapula\b", low):
         return "lessons/02-scapula.html"
+    # C1 (atlas), C2 (axis), C3–C7, the set of cervical vertebrae, and a
+    # part named as belonging to one of those. The 4.3 element list has no
+    # separate parent mesh and no child part meshes. Thoracic vertebrae,
+    # lumbar vertebrae, sacrum, coccyx, ribs, and sternum stay unlinked.
+    if low in {"atlas", "axis"} or "cervical vertebra" in low:
+        return "lessons/19-cervical-vertebrae.html"
+    if re.search(r"\bof (the )?(atlas|axis)\b", low):
+        return "lessons/19-cervical-vertebrae.html"
     return ""
 
 
