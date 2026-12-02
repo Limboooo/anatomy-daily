@@ -333,6 +333,12 @@ def lesson_for(name: str) -> str:
         return "lessons/01-clavicle.html"
     if re.search(r"\bscapula\b", low):
         return "lessons/02-scapula.html"
+    # T1–T12, the set of thoracic vertebrae, and a part named as belonging
+    # to one of those. The 4.3 element list has no separate parent mesh and
+    # no child part meshes. Cervical vertebrae, lumbar vertebrae, the rest
+    # of the column, ribs, and sternum stay unlinked.
+    if "thoracic vertebra" in low:
+        return "lessons/20-thoracic-vertebrae.html"
     return ""
 
 

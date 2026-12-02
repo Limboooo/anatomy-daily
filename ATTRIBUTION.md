@@ -39,7 +39,7 @@
 | 左肩胛骨 | FJ3279 | BP23279 | FMA13396 | Left scapula | `87cebf8702718e03dd10afbee87a50abce47139802ff305c749b33f40d451fda` |
 | 左肱骨 | FJ6373 | BP24066 | FMA23131 | Left humerus | `fe3987aa1ce56130acc913ef5b7299000ae56ffa6d3f35e0e0c0b205ab457efe` |
 
-全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。
+全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。12 节胸椎（第 1 到第 12 胸椎，FMA9165、FMA9187、FMA9209、FMA9248、FMA9922、FMA9945、FMA9968、FMA9991、FMA10014、FMA10037、FMA10059、FMA10081）点下去进入第 20 课。4.3 元素网格里没有单独的「胸椎集合」父节点（FMA72064），也没有把椎体、椎弓、横突或棘突拆成子网格，可点的就是这 12 块椎骨。锁骨和肩胛骨仍进入各自的课。颈椎、腰椎、骶骨、胸骨、肋骨、肋软骨和其他骨头的点击不变。
 
 同一块骨头若有两份重叠的 FJ，保留编号较大的那份，和锁骨课选用 FJ6347 而不是较早的 FJ3237 是同一条规则。有几份较新的右侧指骨、趾骨文件重心落在身体左侧，已丢掉，留下位于右侧的那份。左髋骨用较新的骨性部分 FJ6398（FMA236884），不再叠上较早的 FJ3288。
 
@@ -71,6 +71,14 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 20 课胸椎同样使用这一来源。位置图是全身正面与左侧面官方静帧，红色标出可渲染父级 FMA72064 set of thoracic vertebrae，覆在骨架 FMA5018 上。测试中父级与十二块叶子 T1–T12（FMA9165、FMA9187、FMA9209、FMA9248、FMA9922、FMA9945、FMA9968、FMA9991、FMA10014、FMA10037、FMA10059、FMA10081）渲染逐字节相同。转动是全身旋转，以及胸椎特写旋转（特写中骨架 FMA5018 半透明，且不计入包围盒）。中文标注为本课所加：
+
+- `media/thoracic-locator.png`：正面与左侧面并排
+- `media/thoracic-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/thoracic-rotate-closeup.mp4`：胸椎特写旋转（特写中骨架 FMA5018 半透明，且不计入包围盒），已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +91,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray82](https://commons.wikimedia.org/wiki/File:Gray82.png) 一块典型胸椎的上面观，可见椎体、椎弓、椎孔、椎体两侧的肋凹，以及上关节突
+- [Gray90](https://commons.wikimedia.org/wiki/File:Gray90.png) 一块典型胸椎的侧面观，可见椎体上下缘的半关节面、横突上与肋结节相关节的关节面，以及明显向下斜的棘突
 
 ## 页面上的三维查看器
 
