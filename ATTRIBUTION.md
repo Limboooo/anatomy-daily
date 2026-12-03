@@ -71,11 +71,11 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
-第 21 课腰椎同样使用这一来源。位置图是全身正面与左侧面官方静帧，红色标出可渲染父级 FMA72065 set of lumbar vertebrae，覆在骨架 FMA5018 上。测试中父级与五块叶子 L1–L5（FMA13072、FMA13073、FMA13074、FMA13075、FMA13076）渲染逐字节相同。转动是全身旋转，以及腰椎特写旋转（特写中骨架 FMA5018 半透明，且不计入包围盒）。中文标注为本课所加：
+第 21 课腰椎同样使用这一来源。位置图是全身正面与左侧面，红色标出腰椎（FMA72065 set of lumbar vertebrae，覆在骨架 FMA5018 上；五块椎骨为 FMA13072–FMA13076）。转动是全身旋转，以及腰椎特写旋转（特写中其余骨架半透明）。中文标注为本课所加：
 
 - `media/lumbar-locator.png`：正面与左侧面并排
 - `media/lumbar-rotate-body.mp4`：全身旋转，已转成 H.264
-- `media/lumbar-rotate-closeup.mp4`：腰椎特写旋转（特写中骨架 FMA5018 半透明，且不计入包围盒），已转成 H.264
+- `media/lumbar-rotate-closeup.mp4`：腰椎特写旋转，已转成 H.264
 
 这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。
 
