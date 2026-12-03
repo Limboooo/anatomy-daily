@@ -304,7 +304,7 @@
     "bp": "BP23617",
     "fma": "FMA13076",
     "sha256": "91a45192b217738af6e18cd979907d858b8dc5ae30831c3d0edcc7c83bf112b0",
-    "lesson": "",
+    "lesson": "lessons/21-lumbar-vertebrae.html",
     "vertices": 2115
   },
   {
@@ -326,7 +326,7 @@
     "bp": "BP23647",
     "fma": "FMA13072",
     "sha256": "3d5c43595140cf7e17d3698ec8d03568cacfeb6352b82d9cf2ed3a6ab097868f",
-    "lesson": "",
+    "lesson": "lessons/21-lumbar-vertebrae.html",
     "vertices": 1682
   },
   {
@@ -359,7 +359,7 @@
     "bp": "BP23680",
     "fma": "FMA13075",
     "sha256": "819bc08eef893a233a1292d76e9ba3c8d12151097526bca0624935dd10a95808",
-    "lesson": "",
+    "lesson": "lessons/21-lumbar-vertebrae.html",
     "vertices": 1968
   },
   {
@@ -2603,7 +2603,7 @@
     "bp": "BP23671",
     "fma": "FMA13073",
     "sha256": "f754ca81497dbf3d52a96d4243c74c692c6d3b4a5027db4d950bf6934e5a728a",
-    "lesson": "",
+    "lesson": "lessons/21-lumbar-vertebrae.html",
     "vertices": 1875
   },
   {
@@ -2746,7 +2746,7 @@
     "bp": "BP23454",
     "fma": "FMA13074",
     "sha256": "eefd71864836c9138d817d757932c987f94b0aff72fd825d92153052d4bf25b4",
-    "lesson": "",
+    "lesson": "lessons/21-lumbar-vertebrae.html",
     "vertices": 1849
   },
   {
