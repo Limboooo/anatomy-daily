@@ -7,16 +7,17 @@
 ## 怎么看
 
 - 网页（GitHub Pages）：https://limboooo.github.io/anatomy-daily/
-- 每天中午还会在微信推当天那课的要点、位置图、短视频和一页 PDF。网页是更细的交互版，可以拖动旋转立体骨头、点结构、对照图、顺着联动看。
+- 每天中午还会在微信推当天那课的要点、位置图、短视频和 PDF。网页是更细的交互版，可以拖动旋转立体骨头、点结构、对照图、顺着联动看。
 
 目前已上线：
 
 1. [锁骨](https://limboooo.github.io/anatomy-daily/lessons/01-clavicle.html)
 2. [肩胛骨](https://limboooo.github.io/anatomy-daily/lessons/02-scapula.html)
+22. [骶骨与尾骨](https://limboooo.github.io/anatomy-daily/lessons/22-sacrum-coccyx.html)
 
-另外两页还在单独的分支上，合进 `main` 之前不会出现在上面的网站里：
+另外两页：
 
-- [全身骨骼](skeleton.html)：站立的整副骨架，可旋转缩放。点锁骨或肩胛骨进入已有的课，点其他骨头停在本页。
+- [全身骨骼](skeleton.html)：站立的整副骨架，可旋转缩放。点锁骨或肩胛骨进入各自的课，点骶骨（这块网格连着尾骨）进入第 22 课，点颈椎、胸椎、腰椎、胸骨、肋骨和其他骨头停在本页。
 - [肩带联动](shoulder.html)：拖左锁骨、左肩胛骨或左肱骨，另外两块按胸锁、肩锁和肩关节跟着动。锁骨课和肩胛骨课里的单块骨头查看器仍保留。
 
 ## 配图原则
@@ -41,5 +42,6 @@ python3 -m http.server 8080
 - http://127.0.0.1:8080/shoulder.html
 - http://127.0.0.1:8080/lessons/01-clavicle.html
 - http://127.0.0.1:8080/lessons/02-scapula.html
+- http://127.0.0.1:8080/lessons/22-sacrum-coccyx.html
 
 在模型上拖动可以旋转，滚动或捏合可以缩放。肩带那一页要拖在骨头上，旁边的骨头才会跟着动；拖空白处只转动视角。
