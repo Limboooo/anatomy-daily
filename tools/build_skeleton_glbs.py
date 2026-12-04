@@ -333,6 +333,10 @@ def lesson_for(name: str) -> str:
         return "lessons/01-clavicle.html"
     if re.search(r"\bscapula\b", low):
         return "lessons/02-scapula.html"
+    # FMA16202 is one mesh and already includes the coccyx. A separate
+    # coccyx element, if a later parts list has one, belongs to the same lesson.
+    if re.search(r"\bsacrum\b", low) or re.search(r"\bcoccyx\b", low):
+        return "lessons/22-sacrum-coccyx.html"
     return ""
 
 

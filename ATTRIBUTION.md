@@ -39,7 +39,7 @@
 | 左肩胛骨 | FJ3279 | BP23279 | FMA13396 | Left scapula | `87cebf8702718e03dd10afbee87a50abce47139802ff305c749b33f40d451fda` |
 | 左肱骨 | FJ6373 | BP24066 | FMA23131 | Left humerus | `fe3987aa1ce56130acc913ef5b7299000ae56ffa6d3f35e0e0c0b205ab457efe` |
 
-全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。
+全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。官方 parts 列表里 FMA16202 是 sacrum，这一版网格已经包含尾骨，所以模型里只有 `sacrum` 一个节点（FJ6484，表示 ID BP22840），没有名为 coccyx 的节点。点这块骨头进入第 22 课。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。
 
 同一块骨头若有两份重叠的 FJ，保留编号较大的那份，和锁骨课选用 FJ6347 而不是较早的 FJ3237 是同一条规则。有几份较新的右侧指骨、趾骨文件重心落在身体左侧，已丢掉，留下位于右侧的那份。左髋骨用较新的骨性部分 FJ6398（FMA236884），不再叠上较早的 FJ3288。
 
@@ -71,7 +71,12 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
-位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
+锁骨和肩胛骨位置图上的中文标注为本课所加。这两课的转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
+
+第 22 课骶骨与尾骨：
+
+- 位置图是 Anatomography 全身正面与左侧面的官方静帧，拼在同一张图上。红色是 FMA16202 sacrum，覆在骨架 FMA5018 上。BodyParts3D 4.3 中 FMA16202 的网格已经包含尾骨：单独渲染 FMA20229 没有红色像素，FMA16202 与 FMA16202 加上 FMA20229 的静帧逐字节相同。中文标注为本课所加。
+- 全身位置转动、骶骨与尾骨特写转动是同一来源的 H.264 短视频。特写里骨架 FMA5018 半透明，并且不计入包围盒。
 
 ## 格雷氏解剖学（1918）
 
@@ -83,6 +88,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray95](https://commons.wikimedia.org/wiki/File:Gray95.png) 骶骨盆面（前面观）
+- [Gray97](https://commons.wikimedia.org/wiki/File:Gray97.png) 骶骨与尾骨侧面观
 
 ## 页面上的三维查看器
 
