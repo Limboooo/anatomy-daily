@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 23 课斜方肌同样使用这一来源。位置图是全身背面与左侧面官方静帧，三份着色覆在骨架（FMA5018）上：上份／下降部 FMA32557 红 `#C42020`，中份／横部 FMA32556 黄 `#E6B800`，下份／上升部 FMA32555 绿 `#2E8A4E`。父级 FMA9626 在正面、背面、左侧面均无红色像素，不能单独渲染。三份与六片叶子（FMA33586／33587、FMA33584／33585、FMA33581／33583）在三视图上逐字节相同，所以采用三份作为最小正确高亮。背面用 CameraMode `back`；`posterior` 会回到默认正面。特写是背面，骨架半透明且不计入包围盒，镜头框住斜方肌，三色与位置图一致。中文标注和三色图例为本课所加：
+
+- `media/trapezius-locator.png`：背面与左侧面并排
+- `media/trapezius-parts-closeup.png`：三份背面特写
+- `media/trapezius-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/trapezius-rotate-closeup.mp4`：斜方肌特写旋转，骨架半透明且不计入包围盒，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray409](https://commons.wikimedia.org/wiki/File:Gray409.png) 浅层背肌：可见斜方肌上、中、下三份，以及锁骨外侧、肩峰和肩胛冈这些肩带止点
 
 ## 页面上的三维查看器
 
