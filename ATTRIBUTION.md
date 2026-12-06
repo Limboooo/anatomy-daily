@@ -70,8 +70,12 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - anterior view](https://commons.wikimedia.org/wiki/File:Scapula_-_anterior_view.png)
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
+- [Latissimus dorsi muscle animation2](https://commons.wikimedia.org/wiki/File:Latissimus_dorsi_muscle_animation2.gif)（2012-11-17）。位置图用第 30 帧背面和第 15 帧左侧面；全身转动短视频用全部 60 帧转成 H.264。Commons SHA-1 `34de9fe9917421802b3e934970d995eda20c70ca`。
+- [Latissimus dorsi muscle animation5](https://commons.wikimedia.org/wiki/File:Latissimus_dorsi_muscle_animation5.gif)。特写转动：胸廓隐藏，肩胛与第 10–12 肋半透明。Commons SHA-1 `58d2908d0026a015429eda77f8daf809faf48a50`。
 
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
+
+背阔肌这课的位置图没有走 Anatomography 的 map API。实测父级 FMA13357 和左右叶 FMA13358、FMA13359 在正面、背面、左侧面都没有红色像素，而且这三条都不在 LATEST 的 isa/partof parts list 里。所以位置图直接从上面那份官方旋转 GIF 抽帧，中文标注和米色底是本课加的。
 
 ## 格雷氏解剖学（1918）
 
@@ -83,6 +87,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray392](https://commons.wikimedia.org/wiki/File:Gray392.png) 胸腹侧面，可见背阔肌在侧腰与前锯肌、腹外斜肌交界
+- [Gray409](https://commons.wikimedia.org/wiki/File:Gray409.png) 浅层背肌，可见背阔肌、腰三角、髂嵴与肩带止点方向
 
 ## 页面上的三维查看器
 
