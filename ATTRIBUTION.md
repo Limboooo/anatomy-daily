@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 25 课竖脊肌同样使用这一来源。位置图是全身背面与左侧面，三柱着色覆在骨架（FMA5018）上：髂肋肌 FMA77177 红 `#C42020`，最长肌 FMA77178 黄 `#E6B800`，棘肌 FMA77179 绿 `#2E8A4E`。群组父级 FMA71302 不在 LATEST parts list 里，正面、背面、左侧面均无红色像素，不能单独渲染。分区与左右叶在三视图上逐字节相同。三柱与分区几乎相同，背面红像素分别是 13205 与 12973，所以采用三柱作为教学上最小正确的高亮。LATEST 列表没有颈棘肌、头棘肌。特写是背面，骨架半透明且不计入包围盒，三色与位置图一致。中文标注和三色图例为本课所加：
+
+- `media/erector-spinae-locator.png`：背面与左侧面并排
+- `media/erector-spinae-columns-closeup.png`：三柱背面特写
+- `media/erector-spinae-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/erector-spinae-rotate-closeup.mp4`：竖脊肌特写旋转，骨架半透明且不计入包围盒，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray389](https://commons.wikimedia.org/wiki/File:Gray389.png) 深部竖脊肌：可见髂肋肌、最长肌、棘肌三柱，以及更深面的多裂肌、半棘肌
 
 ## 页面上的三维查看器
 
