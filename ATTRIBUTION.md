@@ -73,6 +73,20 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
+第 27 课腹外斜肌与腹内斜肌没有使用这一来源的位置图或转动短视频。维基共享资源上的 Anatomography 肌肉旋转 GIF 没有腹外斜肌或腹内斜肌，所以这一课没有转动短视频。位置图改用下面的 OpenStax 图。
+
+## OpenStax《Anatomy and Physiology》
+
+作者：OpenStax College（Rice University）
+
+许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+第 27 课位置图来自维基共享资源 [1112 Muscles of the Abdomen Anterolateral.png](https://commons.wikimedia.org/wiki/File:1112_Muscles_of_the_Abdomen_Anterolateral.png)。这是 OpenStax《Anatomy and Physiology》图 11.12 的 (a) 前外侧观。同一张图在《Anatomy and Physiology》2e 里编为图 11.16，见 [11.4 Axial Muscles of the Abdominal Wall, and Thorax](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax)。课页和图片页脚仍按这张文件自己的编号，写作图 11.12（a）。
+
+原图英文标注保留，解剖绘制没有重画。本课加了中文标题「腹外斜肌与腹内斜肌在人体中的位置」和页脚署名，存为 `media/obliques-locator.png`。
+
+OpenStax 建议注明可免费阅读：<https://openstax.org/books/anatomy-and-physiology/pages/1-introduction>。
+
 ## 格雷氏解剖学（1918）
 
 艺术家：Henry Vandyke Carter
@@ -83,6 +97,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray392](https://commons.wikimedia.org/wiki/File:Gray392.png) 腹外斜肌。仓库里的 `media/gray392.png` 与维基共享资源原件逐字节相同，SHA-1 `1757ab2607d8d8b0f3efe6b938c04b37235bb1f3`
+- [Gray395](https://commons.wikimedia.org/wiki/File:Gray395.png) 腹内斜肌。仓库里的 `media/gray395.png` 与维基共享资源原件逐字节相同，SHA-1 `7fb50650a38b2217217a0d161add543d33d77a5f`
 
 ## 页面上的三维查看器
 
