@@ -41,7 +41,7 @@
 
 全身那一份一共 254 个元素，左右成对，外加颅骨、下颌、舌骨、胸骨三块、24 根肋骨、第 1 到第 10 肋软骨、7 节颈椎、12 节胸椎、5 节腰椎、骶骨、上肢带和游离上肢骨、髋骨、游离下肢骨、腕骨、跗骨、掌骨、跖骨、指骨、趾骨、足部籽骨和牙齿。逐条的文件号、表示 ID、概念和 SHA-256 在 `models/skeleton-sources.json`。4.3 清单里没有单独的尾骨元素。椎间盘没有收进来，它们不是骨头。肋软骨收进来，是为了让肋弓连到胸骨，点下去会标明是软骨。
 
-同一块骨头若有两份重叠的 FJ，保留编号较大的那份，和锁骨课选用 FJ6347 而不是较早的 FJ3237 是同一条规则。有几份较新的右侧指骨、趾骨文件重心落在身体左侧，已丢掉，留下位于右侧的那份。左髋骨用较新的骨性部分 FJ6398（FMA236884），不再叠上较早的 FJ3288。
+同一块骨头若有两份重叠的 FJ，保留编号较大的那份，和锁骨课选用 FJ6347 而不是较早的 FJ3237 是同一条规则。有几份较新的右侧指骨、趾骨文件重心落在身体左侧，已丢掉，留下位于右侧的那份。左髋骨用较新的骨性部分 FJ6398（FMA236884），不再叠上较早的 FJ3288。全身骨骼里点左髋骨或右髋骨进入第 31 课。右髋骨是 FJ3152（FMA16586）。位置图上的左髋骨是 FMA16587，右髋骨是 FMA16586；模型里留下的左髋骨是上面说的骨性部分，点下去进的是同一课。
 
 变换只有这些：源坐标是毫米，+X 为左、+Y 为后、+Z 为上；换成 glTF 的米、+Y 向上、+Z 朝前（默认相机看见脸）；再把整副模型的包围盒中心移到原点。肩带文件用这三块骨头自己的包围盒中心，关节之间的相对位置不变。法线按面重算。顶点没有平滑、减面或重塑。步骤在 `tools/build_skeleton_glbs.py`。
 
@@ -71,7 +71,13 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
-位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
+锁骨和肩胛骨位置图上的中文标注为本课所加。这两课的转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
+
+第 31 课骨盆（髋骨）：
+
+- 位置图是 Anatomography 全身正面，红色标出左右髋骨：右髋骨 FMA16586，左髋骨 FMA16587。后面与骶骨相接，外侧的髋臼接着股骨头。中文标题和说明为本课所加。
+- 特写是同一来源的骨盆前面，红色仍是左右髋骨，中间偏后没有涂红的是骶骨。中文标题和说明为本课所加。
+- 全身位置转动、骨盆特写转动是同一来源的 H.264 短视频。
 
 ## 格雷氏解剖学（1918）
 
@@ -83,6 +89,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray241](https://commons.wikimedia.org/wiki/File:Gray241.png) 男性骨盆前面观
 
 ## 页面上的三维查看器
 
