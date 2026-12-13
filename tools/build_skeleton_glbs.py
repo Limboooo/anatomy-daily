@@ -333,6 +333,10 @@ def lesson_for(name: str) -> str:
         return "lessons/01-clavicle.html"
     if re.search(r"\bscapula\b", low):
         return "lessons/02-scapula.html"
+    # Left and right hip bones, including "Bony part of left hip bone".
+    # Do not match femur, sacrum, or the lumbar vertebrae.
+    if "hip bone" in low:
+        return "lessons/31-pelvis.html"
     return ""
 
 
