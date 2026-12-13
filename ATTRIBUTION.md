@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 30 课膈肌同样使用这一来源。位置图是全身正面，红色为膈肌，概念编号 FMA13295，覆在骨架上。特写未叠骨架，正面偏下看向圆顶内侧，便于看清圆顶、膈脚和裂孔。中文标题、图例和页脚署名为本课所加：
+
+- `media/diaphragm-locator.png`：全身正面
+- `media/diaphragm-closeup.png`：膈肌特写，未叠骨架
+- `media/diaphragm-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/diaphragm-rotate-closeup.mp4`：膈肌特写旋转，未叠骨架，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。视频文件注释为 “Anatomography by hfujihas@bits.cc”。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray391](https://commons.wikimedia.org/wiki/File:Gray391.png) 膈肌下面观：中心腱、腔静脉孔、食管裂孔、主动脉裂孔和左右膈脚
 
 ## 页面上的三维查看器
 
