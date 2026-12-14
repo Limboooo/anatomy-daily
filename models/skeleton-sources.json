@@ -480,7 +480,7 @@
     "bp": "BP23820",
     "fma": "FMA24475",
     "sha256": "a490ea9358561ca8007b31c3c2cf7d2b8ff8d4492a827d0529e5f316f2b808be",
-    "lesson": "",
+    "lesson": "lessons/32-femur.html",
     "vertices": 1577
   },
   {
@@ -1811,7 +1811,7 @@
     "bp": "BP23346",
     "fma": "FMA24474",
     "sha256": "09c31eea393904808b84bedc2064c819c92ef2a487311f6153ef8b55a6bd960a",
-    "lesson": "",
+    "lesson": "lessons/32-femur.html",
     "vertices": 1568
   },
   {
