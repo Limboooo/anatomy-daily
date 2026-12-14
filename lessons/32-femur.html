@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 32 课 · 股骨</title>
+  <meta name="description" content="股骨是大腿里那根最长最粗的长骨。上端连髋，下端连膝，以及它在深蹲、硬拉和弓步里怎么配合。">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="module" src="../js/model-viewer.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" href="../index.html">← 目录</a>
+      <a class="brand" href="../index.html">人体小课</a>
+    </div>
+    <header class="hero">
+      <p class="kicker">第 32 课 · 骨头</p>
+      <h1>股骨</h1>
+      <p class="lede">femur。大腿里那根骨头，也是全身最长、最粗的长骨。上端连髋，下端连膝。</p>
+    </header>
+    <section class="card" id="model">
+      <h2>立体模型</h2>
+      <p class="viewer-hint">拖动可旋转，捏合或滚动可缩放。</p>
+      <div class="media">
+        <model-viewer
+          class="bone"
+          src="../models/femur-left.glb"
+          alt="左股骨三维模型，上端是股骨头，下端是两个髁。拖动可旋转，捏合或滚动可缩放。"
+          camera-controls
+          touch-action="none"
+          interaction-prompt="none"
+          shadow-intensity="0.7"
+          shadow-softness="1"
+          exposure="0.95"
+          environment-image="legacy"
+          camera-orbit="32deg 72deg auto"
+          min-camera-orbit="auto auto 18%"
+          max-camera-orbit="auto auto 400%"
+          field-of-view="30deg"
+        ></model-viewer>
+      </div>
+      <p class="viewer-error" hidden>这个浏览器打不开立体模型，可以继续看下面的位置图和转动短视频。</p>
+      <p class="cap">左股骨。上端是股骨头和股骨颈，下端是内外侧髁。网格来自 BodyParts3D 4.3（FJ6370，FMA24475），© The Database Center for Life Science，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。从全身模型里拆出这一块，只把包围盒中心移到原点，形状未改。</p>
+      <p><a href="../skeleton.html">在全身骨骼里点左右股骨，会进入这一课</a></p>
+    </section>
+    <nav class="toc">
+      <a href="#model">立体</a>
+      <a href="#place">位置</a>
+      <a href="#shape">结构</a>
+      <a href="#link">联动</a>
+      <a href="#move">动作里怎么干活</a>
+      <a href="#touch">自己摸一下</a>
+      <a href="#media">图和视频</a>
+      <a href="#source">来源</a>
+    </nav>
+
+    <section class="card" id="place">
+      <h2>它在哪儿</h2>
+      <p>大腿外侧从髋到膝这一段，深处就是股骨。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/femur-locator.png" aria-label="放大股骨位置图">
+          <img src="../media/femur-locator.png" alt="全身骨骼正面，红色标出左右股骨，上端伸进髋臼，下端连着膝关节">
+        </button>
+      </div>
+      <p class="cap">红色标出的就是左右股骨，全身正面。上端股骨头伸进髋臼，下端连着膝关节。Anatomography，CC BY-SA 2.1 JP。点图可放大。</p>
+    </section>
+
+    <section class="card" id="shape">
+      <h2>长什么样</h2>
+      <p>股骨的拉丁名是 femur。它是大腿里那根骨头，也是全身最长、最粗的长骨。上端有一个圆圆的股骨头，伸进髋骨外侧的髋臼，组成髋关节；头下面较细的一段是股骨颈。颈的外侧有一块大突起，叫大转子，后内侧偏下还有一块小转子。中间是股骨干。下端变宽，分成内侧髁和外侧髁，和胫骨上端相接，组成膝关节的主要部分；两髁前面之间有一块平滑的面，髌骨就在这里上下滑动。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/femur-closeup.png" aria-label="放大股骨特写">
+          <img src="../media/femur-closeup.png" alt="左右股骨特写，前面可见股骨头、股骨颈、大转子和下端的内外侧髁">
+        </button>
+      </div>
+      <p class="cap">左右股骨特写，前面看。红色是股骨，灰色骨盆只作参照。Anatomography，CC BY-SA 2.1 JP。点图可放大。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/gray244.png" aria-label="放大格雷氏解剖学股骨前面图">
+          <img src="../media/gray244.png" alt="格雷氏解剖学 1918 年版图版 244，右股骨前面">
+        </button>
+      </div>
+      <p class="cap">格雷氏解剖学 1918 年版图版 244：右股骨前面，能看清股骨头、股骨颈、大转子和两个髁。公有领域。点图可放大。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/gray245.png" aria-label="放大格雷氏解剖学股骨后面图">
+          <img src="../media/gray245.png" alt="格雷氏解剖学 1918 年版图版 245，右股骨后面">
+        </button>
+      </div>
+      <p class="cap">图版 245：右股骨后面，能看到小转子、臀肌粗隆和后面的粗线。</p>
+    </section>
+
+    <section class="card" id="link">
+      <h2>跟谁联动</h2>
+      <p>股骨上连髋、下连膝，肌肉拉着它屈伸、外展和内收。点开看它跟谁一起干活。</p>
+      <details class="fold">
+        <summary>髋臼 · 髋关节</summary>
+        <p>上端，股骨头和髋臼组成球窝关节，屈、伸、外展、内收和旋转都发生在这里，骨盆课讲过这一处。</p>
+      </details>
+      <details class="fold">
+        <summary>胫骨 · 膝关节</summary>
+        <p>下端，股骨髁坐在胫骨上端，膝关节主要做屈伸，屈膝时还能有一点旋转。</p>
+      </details>
+      <details class="fold">
+        <summary>髌骨</summary>
+        <p>髌骨被股四头肌腱包着，向下经髌韧带连到胫骨粗隆，伸膝时它在股骨前面的滑车上滑动，能改善股四头肌的力臂。</p>
+      </details>
+      <details class="fold">
+        <summary>髂腰肌、臀中肌、臀小肌和臀大肌</summary>
+        <p>肌肉方面，髂腰肌止于小转子，负责屈髋。臀中肌和臀小肌止于大转子，负责髋外展，单腿站时帮忙稳住骨盆。臀大肌一部分止于股骨后面的臀肌粗隆，主要伸髋。</p>
+      </details>
+      <details class="fold">
+        <summary>股四头肌、腘绳肌和内收肌</summary>
+        <p>股四头肌里，股中间肌和股内、外侧肌起自股骨，向下经髌骨伸膝；股直肌起自骨盆，还能屈髋。腘绳肌跨过髋和膝，屈膝、伸髋时都拉着这根骨头。大腿内侧的内收肌群附着在股骨后面的粗线上，负责把大腿往里收。</p>
+      </details>
+    </section>
+
+    <section class="card" id="move">
+      <h2>在动作里怎么干活</h2>
+      <p>这是讲结构怎么配合，不是训练计划。</p>
+      <details class="fold" open>
+        <summary>深蹲</summary>
+        <p>深蹲时，髋关节和膝关节一起屈，股骨相对骨盆和胫骨改变角度；站起来时，臀大肌、腘绳肌伸髋，股四头肌伸膝，股骨被这些肌肉带着回到直立。容易错的是膝盖往里扣，股骨在髋臼里相对内收、内旋，常见于臀中肌一侧没把住，或者脚和膝的方向不一致。</p>
+      </details>
+      <details class="fold">
+        <summary>硬拉和髋铰链</summary>
+        <p>硬拉和髋铰链主要是髋关节屈伸，股骨绕着髋臼转，躯干跟着走；容易错的是弯腰代替屈髋。</p>
+      </details>
+      <details class="fold">
+        <summary>弓步</summary>
+        <p>弓步是前后分开的单腿支撑，前腿的股骨要同时配合髋和膝，站立侧骨盆若歪，往往和髋外展控制有关。</p>
+      </details>
+      <p>这是解剖讲解，不是训练指导，也不是诊断。</p>
+    </section>
+
+    <section class="card" id="touch">
+      <h2>自己摸一下</h2>
+      <p>髋外侧能摸到的骨突是大转子，手放在裤缝外侧、髋关节稍下方就能碰到。膝盖两侧鼓起来的骨突，外侧是股骨外侧髁，内侧是股骨内侧髁。膝盖前面那块能推动的骨头是髌骨，不是股骨本身，但它贴在股骨下端前面滑动。</p>
+    </section>
+
+    <section class="card" id="media">
+      <h2>转动短视频和 PDF</h2>
+      <p>全身转动，看股骨在骨架里的位置。红色那两根就是。</p>
+      <div class="media">
+        <video controls playsinline preload="metadata" poster="../media/femur-locator.png" title="股骨全身转动">
+          <source src="../media/femur-rotate-body.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="cap">Anatomography / BodyParts3D，CC BY-SA 2.1 JP。</p>
+      <p>特写转一圈，看股骨头、股骨颈、大转子和内外侧髁。</p>
+      <div class="media">
+        <video controls playsinline preload="metadata" poster="../media/femur-closeup.png" title="股骨特写转动">
+          <source src="../media/femur-rotate-closeup.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="cap">同一来源的特写转动，已转成 H.264 短视频。</p>
+      <p>完整 PDF 里有讲解全文、位置图和细部图。</p>
+      <div class="actions">
+        <a class="btn ghost" href="../media/lesson-32-femur.pdf">下载完整 PDF</a>
+      </div>
+    </section>
+
+    <section class="card" id="source">
+      <h2>来源与许可</h2>
+      <p>立体模型：BodyParts3D 4.3 左股骨（文件 FJ6370，概念 FMA24475），与全身骨骼用的是同一份网格。生命科学数据库归档的现行许可是 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，署名 “BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”。Anatomography 页面仍要求保留较早的 CC BY-SA 2.1 JP 署名。右股骨是 FJ6459，概念 FMA24474。</p>
+      <p>位置图、特写和转动影像：Anatomography（Life Science Database / BodyParts3D），<a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC BY-SA 2.1 JP</a>。右股骨 FMA24474，左股骨 FMA24475。原图见维基共享资源。</p>
+      <p>细部图：Henry Vandyke Carter，《格雷氏解剖学》1918 年版图版 244（右股骨前面）、245（右股骨后面），公有领域。</p>
+      <p>这是解剖讲解，不代替训练指导，也不代替就医。</p>
+    </section>
+
+    <nav class="nav-lessons">
+      <span>上一课：骨盆（未开课）</span>
+      <span>下一课：臀大肌（未开课）</span>
+    </nav>
+    <footer>
+      <p><a href="../index.html">返回目录</a> · <a href="../ATTRIBUTION.md">全部来源</a></p>
+    </footer>
+  </div>
+  <dialog class="lb" aria-label="放大图片">
+    <img alt="">
+    <form method="dialog"><button type="submit">关闭</button></form>
+  </dialog>
+  <script src="../js/bone-viewer.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
