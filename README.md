@@ -13,6 +13,7 @@
 
 1. [锁骨](https://limboooo.github.io/anatomy-daily/lessons/01-clavicle.html)
 2. [肩胛骨](https://limboooo.github.io/anatomy-daily/lessons/02-scapula.html)
+
 32. [股骨](https://limboooo.github.io/anatomy-daily/lessons/32-femur.html)
 
 另外两页还在单独的分支上，合进 `main` 之前不会出现在上面的网站里：
