@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 33 课臀大肌同样使用这一来源。位置图是全身背面，红色为左右臀大肌：右臀大肌概念编号 FMA22328，左臀大肌概念编号 FMA22329。特写是同一块肌肉，骨架半透明，便于看清它和骨盆、股骨的关系。中文标题、图例和页脚署名为本课所加：
+
+- `media/gluteus-maximus-locator.png`：全身背面
+- `media/gluteus-maximus-closeup.png`：臀大肌特写，骨架半透明
+- `media/gluteus-maximus-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/gluteus-maximus-rotate-closeup.mp4`：臀大肌特写旋转，骨架半透明，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -84,6 +93,12 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
 
+## 臀大肌后面观（维基共享资源）
+
+- [Gluteus maximus.png](https://commons.wikimedia.org/wiki/File:Gluteus_maximus.png)：后面观，红色标出左右臀大肌。原作者 sv:Användare:Chrizz，2005-05-30；2005-07-25 由 Nikai 上传至维基共享资源，并用 pngcrush 压缩。仓库中的 `media/gluteus-maximus-posterior.png` 与该原文件一致（510×530，145177 字节），没有重绘。
+
+许可：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。文件页同时标有 GNU 自由文档许可证 1.2 或更新版本。本课按 CC BY-SA 3.0 署名使用，不把这张图改成别的许可。
+
 ## 页面上的三维查看器
 
 `js/model-viewer.min.js` 是 [@google/model-viewer 4.4.0](https://github.com/google/model-viewer/tree/v4.4.0) 的官方打包文件，从 `https://unpkg.com/@google/model-viewer@4.4.0/dist/model-viewer.min.js` 原样放入仓库，只删掉了末尾指向不存在的 `.map` 的一行。GitHub Pages 不需要构建，也不从外网加载这段脚本。
@@ -94,4 +109,4 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 
 ## 页面文字
 
-因使用了 CC BY-SA 2.1 JP 的影像，本仓库中的讲解文字与页面编排亦按 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 共享。上面两个 GLB 文件单独适用 CC BY 4.0。
+因使用了 CC BY-SA 2.1 JP 的影像，本仓库中的讲解文字与页面编排亦按 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 共享。上面两个 GLB 文件单独适用 CC BY 4.0。臀大肌后面观 `media/gluteus-maximus-posterior.png` 单独适用 CC BY-SA 3.0。
