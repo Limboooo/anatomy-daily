@@ -876,7 +876,7 @@
     "bp": "BP23711",
     "fma": "FMA24487",
     "sha256": "571fac5669aa2b9ab718624eb3643cc94986c31970dbd7132041aee555a5318f",
-    "lesson": "",
+    "lesson": "lessons/35-patella.html",
     "vertices": 178
   },
   {
@@ -2207,7 +2207,7 @@
     "bp": "BP23756",
     "fma": "FMA24486",
     "sha256": "b3166f4663d7aab1c99a4f4f635e4fad423db7ca87f349cc3c4e2ea12c5a44b2",
-    "lesson": "",
+    "lesson": "lessons/35-patella.html",
     "vertices": 178
   },
   {
