@@ -47,6 +47,12 @@
 
 肩带页面把三块骨头串在胸锁关节、肩锁关节和肩关节上。拖一块时，相邻的角度一起变，并限制在日常活动范围里，所以内侧端留在胸骨附近，肱骨头留在关节盂里。
 
+## 髌骨课的单块模型
+
+`models/patella-left.glb` 从 `models/skeleton.glb` 的左髌骨拆出。文件 FJ6386，表示 ID BP23711，概念 FMA24487。只把包围盒中心移到原点。法线、三角面和象牙色材质原样复制，顶点没有平滑、减面或重塑。步骤在 `tools/extract_patella_glb.py`。
+
+全身模型里，左髌骨和右髌骨（FJ6473，BP23756，FMA24486）的点击都指向 `lessons/35-patella.html`。锁骨、肩胛骨仍进入各自的课。股骨、髋骨、胫骨、骶骨和其他骨头的点击没有改。这个 GLB 按 CC BY 4.0 再分发，署名与全身骨骼相同。
+
 Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 标志，并写明详细以归档站许诺为准。该页要求同时标注：
 
 > BodyParts3D, Copyright 2008 ライフサイエンス統合データベースセンター licensed by CC 表示-継承 2.1 日本
@@ -71,6 +77,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+髌骨的位置图、特写和两则转动来自 Anatomography（BodyParts3D），同一许可 CC BY-SA 2.1 JP。右髌骨概念 FMA24486，左髌骨概念 FMA24487。位置图和特写是在 Anatomography 画面上加了中文标题和图例；课页里的两则短视频是同一来源的全身转动和特写转动，已转成 H.264 MP4。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +91,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray345](https://commons.wikimedia.org/wiki/File:Gray345.png) 右膝关节前面观
 
 ## 页面上的三维查看器
 
@@ -94,4 +103,4 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 
 ## 页面文字
 
-因使用了 CC BY-SA 2.1 JP 的影像，本仓库中的讲解文字与页面编排亦按 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 共享。上面两个 GLB 文件单独适用 CC BY 4.0。
+因使用了 CC BY-SA 2.1 JP 的影像，本仓库中的讲解文字与页面编排亦按 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 共享。锁骨、肩胛骨、髌骨的单块 GLB，以及全身骨骼和肩带 GLB，单独适用 CC BY 4.0。
