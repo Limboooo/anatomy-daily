@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 36 课股四头肌同样使用这一来源。股四头肌概念编号 FMA22429，在 BodyParts3D 中名为 zone of quadriceps femoris，包含左右两侧和四个头（股直肌、股外侧肌、股内侧肌、股中间肌）。位置图是全身前面，红色为左右股四头肌。特写是同一块肌肉，骨架半透明，髋骨、股骨与胫骨半透明，便于看清它从髋部下方经髌骨连到胫骨上端。中文标题、图例和页脚署名为本课所加：
+
+- `media/quadriceps-locator.png`：全身前面
+- `media/quadriceps-closeup.png`：股四头肌特写，骨架半透明
+- `media/quadriceps-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/quadriceps-rotate-closeup.mp4`：股四头肌特写旋转，骨架半透明，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray430](https://commons.wikimedia.org/wiki/File:Gray430.png) 髂区和大腿前面的肌肉，前面观，第 36 课股四头肌细部图（`media/gray430.png`）
 
 ## 页面上的三维查看器
 
