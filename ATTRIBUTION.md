@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 37 课腘绳肌同样使用这一来源。腘绳肌由左右股二头肌长头 FMA45888/FMA45889、左右股二头肌短头 FMA45891/FMA45892、左右半腱肌 FMA22358/FMA22359、左右半膜肌 FMA22448/FMA22449 组成标红。位置图是全身后面，红色为左右腘绳肌。特写是同一组肌肉，骨架半透明，髋骨、股骨、胫骨、腓骨半透明，便于看清它从坐骨结节一带向下跨过膝盖后面。中文标题、图例和页脚署名为本课所加：
+
+- `media/hamstrings-locator.png`：全身后面
+- `media/hamstrings-closeup.png`：腘绳肌特写，骨架半透明
+- `media/hamstrings-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/hamstrings-rotate-closeup.mp4`：腘绳肌特写旋转，骨架半透明，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray434](https://commons.wikimedia.org/wiki/File:Gray434.png) 大腿后面观，第 37 课腘绳肌细部图（`media/gray434.png`）
 
 ## 页面上的三维查看器
 
