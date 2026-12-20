@@ -11,19 +11,20 @@
 
 目前已上线：
 
-1. [锁骨](https://limboooo.github.io/anatomy-daily/lessons/01-clavicle.html)
-2. [肩胛骨](https://limboooo.github.io/anatomy-daily/lessons/02-scapula.html)
+- [第 1 课 · 锁骨](https://limboooo.github.io/anatomy-daily/lessons/01-clavicle.html)
+- [第 2 课 · 肩胛骨](https://limboooo.github.io/anatomy-daily/lessons/02-scapula.html)
+- [第 38 课 · 胫骨](https://limboooo.github.io/anatomy-daily/lessons/38-tibia.html)
 
 另外两页还在单独的分支上，合进 `main` 之前不会出现在上面的网站里：
 
-- [全身骨骼](skeleton.html)：站立的整副骨架，可旋转缩放。点锁骨或肩胛骨进入已有的课，点其他骨头停在本页。
+- [全身骨骼](skeleton.html)：站立的整副骨架，可旋转缩放。点锁骨、肩胛骨或胫骨进入已有的课，点其他骨头停在本页。
 - [肩带联动](shoulder.html)：拖左锁骨、左肩胛骨或左肱骨，另外两块按胸锁、肩锁和肩关节跟着动。锁骨课和肩胛骨课里的单块骨头查看器仍保留。
 
 ## 配图原则
 
 只用公有领域或开放许可的教材，不用 AI 生成的图或模型当教材。来源和许可见 [ATTRIBUTION.md](ATTRIBUTION.md)。
 
-因 Anatomography 影像采用 CC BY-SA 2.1 JP，本仓库的页面文字与编排也以相同许可共享；格雷氏解剖学图版本身是公有领域。锁骨和肩胛骨的立体网格来自 BodyParts3D 4.3，按数据库现行的 CC BY 4.0 再分发。
+因 Anatomography 影像采用 CC BY-SA 2.1 JP，本仓库的页面文字与编排也以相同许可共享；格雷氏解剖学图版本身是公有领域。锁骨、肩胛骨和胫骨的立体网格来自 BodyParts3D 4.3，按数据库现行的 CC BY 4.0 再分发。胫骨这一块是从全身模型里拆出的左胫骨，只平移了包围盒中心。
 
 ## 技术
 
@@ -41,5 +42,6 @@ python3 -m http.server 8080
 - http://127.0.0.1:8080/shoulder.html
 - http://127.0.0.1:8080/lessons/01-clavicle.html
 - http://127.0.0.1:8080/lessons/02-scapula.html
+- http://127.0.0.1:8080/lessons/38-tibia.html
 
 在模型上拖动可以旋转，滚动或捏合可以缩放。肩带那一页要拖在骨头上，旁边的骨头才会跟着动；拖空白处只转动视角。

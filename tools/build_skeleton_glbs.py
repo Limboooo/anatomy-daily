@@ -333,6 +333,8 @@ def lesson_for(name: str) -> str:
         return "lessons/01-clavicle.html"
     if re.search(r"\bscapula\b", low):
         return "lessons/02-scapula.html"
+    if re.search(r"\btibia\b", low):
+        return "lessons/38-tibia.html"
     return ""
 
 
