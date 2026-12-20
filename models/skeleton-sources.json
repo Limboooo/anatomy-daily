@@ -1151,7 +1151,7 @@
     "bp": "BP23963",
     "fma": "FMA24478",
     "sha256": "b17c5759bbadd4a811f42bd3afc6757b6081222a05e327df28772e8e665f4e7e",
-    "lesson": "",
+    "lesson": "lessons/38-tibia.html",
     "vertices": 873
   },
   {
@@ -2482,7 +2482,7 @@
     "bp": "BP23960",
     "fma": "FMA24477",
     "sha256": "a724c7d10552b7536047ca37384ee94714a35f6284477253726df28ae77e4084",
-    "lesson": "",
+    "lesson": "lessons/38-tibia.html",
     "vertices": 859
   },
   {
