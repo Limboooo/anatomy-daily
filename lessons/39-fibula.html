@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 39 课 · 腓骨</title>
+  <meta name="description" content="腓骨在小腿外侧，上端是腓骨头，下端是外踝。它怎样稳住踝关节，以及在深蹲、提踵和侧向移动里怎么配合。">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    #shape .media img[src*="gray25"] {
+      width: auto;
+      max-width: min(100%, 22rem);
+      margin-inline: auto;
+    }
+    dialog.lb img[src*="gray25"] {
+      width: min(92vw, 28rem);
+      max-width: none;
+      margin-inline: auto;
+    }
+  </style>
+  <script type="module" src="../js/model-viewer.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" href="../index.html">← 目录</a>
+      <a class="brand" href="../index.html">人体小课</a>
+    </div>
+    <header class="hero">
+      <p class="kicker">第 39 课 · 骨头</p>
+      <h1>腓骨</h1>
+      <p class="lede">fibula。小腿外侧那根细长的骨头。上端是腓骨头，下端是脚踝外侧的外踝。</p>
+    </header>
+    <section class="card" id="model">
+      <h2>立体模型</h2>
+      <p class="viewer-hint">拖动可旋转，捏合或滚动可缩放。</p>
+      <div class="media">
+        <model-viewer
+          class="bone"
+          src="../models/fibula-left.glb"
+          alt="左腓骨三维模型，上端是腓骨头，下端是外踝。拖动可旋转，捏合或滚动可缩放。"
+          camera-controls
+          touch-action="none"
+          interaction-prompt="none"
+          shadow-intensity="0.7"
+          shadow-softness="1"
+          exposure="0.95"
+          environment-image="legacy"
+          camera-orbit="28deg 78deg auto"
+          min-camera-orbit="auto auto 18%"
+          max-camera-orbit="auto auto 400%"
+          field-of-view="30deg"
+        ></model-viewer>
+      </div>
+      <p class="viewer-error" hidden>这个浏览器打不开立体模型，可以继续看下面的位置图和转动短视频。</p>
+      <p class="cap">左腓骨。上端膨大是腓骨头，中间是细长的腓骨干，下端向下延伸成外踝。网格来自 BodyParts3D 4.3（FJ6371，FMA24481），© The Database Center for Life Science，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。从全身模型里拆出这一块，只把包围盒中心移到原点，形状未改。</p>
+      <p><a href="../skeleton.html">在全身骨骼里点左右腓骨，会进入这一课</a></p>
+    </section>
+    <nav class="toc">
+      <a href="#model">立体</a>
+      <a href="#what">它是什么</a>
+      <a href="#place">位置</a>
+      <a href="#shape">结构</a>
+      <a href="#link">联动</a>
+      <a href="#move">动作里怎么干活</a>
+      <a href="#touch">自己摸一下</a>
+      <a href="#media">图和视频</a>
+      <a href="#source">来源</a>
+    </nav>
+
+    <section class="card" id="what">
+      <h2>它是什么</h2>
+      <p>腓骨的拉丁名是 fibula。它是小腿外侧那根细长的骨头，按长度比例来说，是全身长骨里最细的一根。腓骨上端膨大，叫腓骨头，位置在膝关节下方偏后外侧；腓骨头不参与组成膝关节，膝关节主要是股骨和胫骨之间的关节。中间是细长的腓骨干。下端向下延伸，末端就是脚踝外侧那块骨突，叫外踝，它比内侧的内踝略低，构成踝关节的外侧壁。腓骨和胫骨之间有骨间膜相连；上端腓骨头和胫骨外侧髁的后外侧形成上胫腓关节，下端两者靠韧带紧密连成下胫腓联合，彼此之间只能有很小的活动。</p>
+    </section>
+
+    <section class="card" id="place">
+      <h2>它在哪儿</h2>
+      <p>先说它在哪儿。</p>
+      <p>腓骨在小腿外侧，也就是远离身体中线的那一侧。膝盖外侧偏下一点，能摸到一个圆圆的小骨突，就是腓骨头。腓骨干大部分被肌肉包着，不太好摸；但往下到小腿外侧靠近脚踝的一段，骨头离皮肤很近，可以直接摸到。脚踝外侧那块明显的骨突是外踝，属于腓骨；脚踝内侧的骨突是内踝，属于胫骨，外踝的位置比内踝略低。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/fibula-locator.png" aria-label="放大腓骨位置图">
+          <img src="../media/fibula-locator.png" alt="全身骨骼前面观，红色标出左右腓骨，在小腿外侧，从膝盖下方外侧延伸到脚踝外侧">
+        </button>
+      </div>
+      <p class="cap">红色标出的就是左右腓骨。前面观，在小腿外侧，从膝盖下方外侧延伸到脚踝外侧。图来自 Anatomography / BodyParts3D。右腓骨 FMA24480，左腓骨 FMA24481。中文标题、图例和页脚署名为本课所加。许可 CC BY-SA 2.1 JP。点图可放大。</p>
+    </section>
+
+    <section class="card" id="shape">
+      <h2>长什么样</h2>
+      <p>上端膨大的是腓骨头，中间是细长的腓骨干，下端向下延伸成外踝。内侧较粗的是胫骨。腓骨头在膝盖下方外侧，并不和股骨组成关节；外踝比内侧的内踝略低。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/fibula-closeup.png" aria-label="放大腓骨特写">
+          <img src="../media/fibula-closeup.png" alt="左右腓骨特写，前面观。红色是腓骨，上端是腓骨头，下端是外踝；周围骨架半透明">
+        </button>
+      </div>
+      <p class="cap">特写，前面观。红色是左右腓骨。上端膨大的是腓骨头，位于胫骨外侧髁的后外侧下方；下端是外踝，位置比内踝略低。内侧较粗的是胫骨。骨架、胫骨、髌骨和距骨半透明，便于看清腓骨和相邻骨头的关系。Anatomography，CC BY-SA 2.1 JP。中文标题、图例和页脚署名为本课所加。点图可放大。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/gray258.png" aria-label="放大格雷氏解剖学右小腿骨前面图">
+          <img src="../media/gray258.png" alt="格雷氏解剖学 1918 年版图版 258，右小腿骨前面观，胫骨在内侧，腓骨在外侧">
+        </button>
+      </div>
+      <p class="cap">格雷氏解剖学 1918 年版图版 258：右小腿骨前面观。胫骨（TIBIA）在内侧，腓骨（FIBULA）在外侧。腓骨头（Head）在上端外侧，顶端有茎突（Styloid process）；腓侧副韧带（Fibular collateral ligament）附着于此。下端是外踝（Lateral malleolus），比内侧的内踝略低。图上的英文标注是原图自带的。公有领域。点图可放大。</p>
+      <div class="media">
+        <button class="shot" type="button" data-full="../media/gray259.png" aria-label="放大格雷氏解剖学右小腿骨后面图">
+          <img src="../media/gray259.png" alt="格雷氏解剖学 1918 年版图版 259，右小腿骨后面观，腓骨在外侧，可见腓骨头、腓骨干和外踝">
+        </button>
+      </div>
+      <p class="cap">图版 259：右小腿骨后面观。腓骨仍在外侧，后面观可见腓骨头、腓骨干，以及下端的外踝和与距骨相接的面。比目鱼肌等部分起自腓骨后面。图上的英文标注是原图自带的。</p>
+    </section>
+
+    <section class="card" id="link">
+      <h2>跟谁联动</h2>
+      <p>再说它跟谁一起干活。</p>
+      <p>腓骨不承担多少身体重量，承重主要靠胫骨。腓骨的主要作用，是在下端构成踝关节的外侧壁，和胫骨下端一起像夹子一样卡住距骨，让踝关节保持稳定；同时它是许多肌肉和韧带的附着点。膝关节外侧的腓侧副韧带从股骨外侧髁连到腓骨头，股二头肌（腘绳肌外侧那一块）也止于腓骨头。小腿外侧的腓骨长肌起自腓骨头和腓骨外侧面上部，腓骨短肌起自腓骨外侧面下三分之二，它们的肌腱绕过外踝后方，主要负责足外翻，也就是脚底转向外侧；踮脚时它们也协助踝跖屈。前面的趾长伸肌、踇长伸肌和第三腓骨肌部分起自腓骨；后面的比目鱼肌上端部分起自腓骨后面，向下加入跟腱，负责踮脚；胫骨后肌和踇长屈肌也部分起自腓骨后面。</p>
+      <details class="fold">
+        <summary>胫骨 · 上胫腓关节和下胫腓联合</summary>
+        <p>腓骨和胫骨之间有骨间膜相连。上端腓骨头和胫骨外侧髁的后外侧形成上胫腓关节，下端两者靠韧带紧密连成下胫腓联合，彼此之间只能有很小的活动。承重主要靠胫骨。</p>
+      </details>
+      <details class="fold">
+        <summary>距骨 · 踝关节外侧壁</summary>
+        <p>腓骨下端的外踝构成踝关节的外侧壁，和胫骨下端一起像夹子一样卡住距骨，让踝关节保持稳定。外踝比内侧的内踝略低。</p>
+      </details>
+      <details class="fold">
+        <summary>腓侧副韧带和股二头肌</summary>
+        <p>膝关节外侧的腓侧副韧带从股骨外侧髁连到腓骨头，股二头肌也止于腓骨头。屈膝时，股二头肌拉着腓骨头，参与屈膝，并协助小腿外旋。腓骨头本身不参与组成膝关节。</p>
+      </details>
+      <details class="fold">
+        <summary>腓骨长肌、腓骨短肌和小腿其他肌肉</summary>
+        <p>腓骨长肌起自腓骨头和腓骨外侧面上部，腓骨短肌起自腓骨外侧面下三分之二，肌腱绕过外踝后方，主要负责足外翻；踮脚时也协助踝跖屈。趾长伸肌、踇长伸肌和第三腓骨肌部分起自腓骨前面；比目鱼肌、胫骨后肌和踇长屈肌部分起自腓骨后面。</p>
+      </details>
+    </section>
+
+    <section class="card" id="move">
+      <h2>在动作里怎么干活</h2>
+      <p>再看训练里怎么配合。</p>
+      <p>深蹲、弓步时，身体重量主要经股骨、胫骨往下传，腓骨更多是在外侧稳住踝关节，并给外侧和后面的肌肉提供附着。提踵（踮脚）时，小腿后群经跟腱发力，腓骨长肌、腓骨短肌在外侧帮忙，维持脚踝不往一边倒。侧向移动、变向或单腿站立时，腓骨肌群和小腿外侧的结构一起工作，帮助控制足部内外翻。屈膝时，股二头肌拉着腓骨头，参与屈膝，并协助小腿外旋。</p>
+      <p>容易错的地方有几个。一是把脚踝外侧的骨突当成胫骨的一部分，其实外踝是腓骨下端，内踝才是胫骨。二是把腓骨头误当成膝关节的一部分，它在膝盖外侧下方，并不和股骨形成关节。三是看脚踝稳定性时只看内侧，忽略了外侧：足内翻扭伤常见于脚踝外侧，外踝正是腓骨下端，踝外侧的韧带也连在这里。四是把小腿外侧的酸胀都算到腓骨上，那里其实主要是腓骨长肌和腓骨短肌。这是解剖讲解，不是训练指导，也不是诊断。</p>
+      <details class="fold" open>
+        <summary>深蹲、提踵、侧向移动和屈膝</summary>
+        <p>这是讲结构怎么配合，不是训练计划。深蹲、弓步时腓骨在外侧稳住踝关节；提踵时腓骨长肌、腓骨短肌在外侧帮忙；侧向移动时帮助控制足部内外翻；屈膝时股二头肌拉着腓骨头。</p>
+      </details>
+    </section>
+
+    <section class="card" id="touch">
+      <h2>自己摸一下</h2>
+      <p>膝盖外侧偏下一点，能摸到一个圆圆的小骨突，就是腓骨头。腓骨干大部分被肌肉包着，不太好摸；但往下到小腿外侧靠近脚踝的一段，骨头离皮肤很近，可以直接摸到。脚踝外侧那块明显的骨突是外踝，属于腓骨；脚踝内侧的骨突是内踝，属于胫骨，外踝的位置比内踝略低。</p>
+    </section>
+
+    <section class="card" id="media">
+      <h2>转动短视频和 PDF</h2>
+      <p>全身转动，看腓骨在骨架里的位置。红色那两根就是。</p>
+      <div class="media">
+        <video controls playsinline preload="metadata" poster="../media/fibula-locator.png" title="腓骨全身转动">
+          <source src="../media/fibula-rotate-body.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="cap">Anatomography / BodyParts3D 全身旋转，已转成 H.264。CC BY-SA 2.1 JP。红色为左右腓骨。</p>
+      <p>特写转一圈，看腓骨头、腓骨干和外踝。骨架半透明，胫骨、髌骨、距骨也是半透明的。</p>
+      <div class="media">
+        <video controls playsinline preload="metadata" poster="../media/fibula-closeup.png" title="腓骨特写转动">
+          <source src="../media/fibula-rotate-closeup.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="cap">同一来源的腓骨特写旋转，骨架半透明，已转成 H.264。CC BY-SA 2.1 JP。</p>
+      <p>完整 PDF 是三页：第一页是讲解全文，第二页是位置图，第三页是 Gray 258、Gray 259 和特写。</p>
+      <div class="actions">
+        <a class="btn ghost" href="../media/lesson-39-fibula.pdf" download="lesson-39-fibula.pdf">下载完整 PDF</a>
+      </div>
+    </section>
+
+    <section class="card" id="source">
+      <h2>来源与许可</h2>
+      <p>立体模型：BodyParts3D 4.3 左腓骨（文件 FJ6371，概念 FMA24481），与全身骨骼用的是同一份网格。生命科学数据库归档的现行许可是 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，署名 “BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”。Anatomography 页面仍要求保留较早的 CC BY-SA 2.1 JP 署名。右腓骨是 FJ6460，概念 FMA24480。</p>
+      <p>位置图、特写和转动影像：Anatomography（Life Science Database / BodyParts3D），<a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC BY-SA 2.1 JP</a>。右腓骨 FMA24480，左腓骨 FMA24481（FMA24479 是不带左右的 fibula）。位置图是全身前面，红色左右腓骨。特写骨架半透明，胫骨、髌骨、距骨半透明。中文标题、图例和说明为本课所加。短视频为 H.264 MP4。详见 <a href="../ATTRIBUTION.md">ATTRIBUTION.md</a>。</p>
+      <p>细部图：Henry Vandyke Carter，《格雷氏解剖学》1918 年版图版 258（右小腿骨前面观）、259（右小腿骨后面观），公有领域。见维基共享资源 <a href="https://commons.wikimedia.org/wiki/File:Gray258.png">Gray258</a>、<a href="https://commons.wikimedia.org/wiki/File:Gray259.png">Gray259</a>。</p>
+      <p>不用 AI 生成的图或模型当教材。</p>
+      <p>这是解剖讲解，不代替训练指导，也不代替就医。</p>
+    </section>
+
+    <nav class="nav-lessons">
+      <span>上一课：胫骨（未开课）</span>
+      <span>下一课：大腿内收肌群（未开课）</span>
+    </nav>
+    <footer>
+      <p><a href="../index.html">返回目录</a> · <a href="../ATTRIBUTION.md">全部来源</a></p>
+    </footer>
+  </div>
+  <dialog class="lb" aria-label="放大图片">
+    <img alt="">
+    <form method="dialog"><button type="submit">关闭</button></form>
+  </dialog>
+  <script src="../js/bone-viewer.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

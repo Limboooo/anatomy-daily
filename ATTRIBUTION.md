@@ -47,6 +47,12 @@
 
 肩带页面把三块骨头串在胸锁关节、肩锁关节和肩关节上。拖一块时，相邻的角度一起变，并限制在日常活动范围里，所以内侧端留在胸骨附近，肱骨头留在关节盂里。
 
+## 腓骨课的单块模型
+
+`models/fibula-left.glb` 从 `models/skeleton.glb` 的左腓骨拆出。文件 FJ6371，表示 ID BP24067，概念 FMA24481。只把包围盒中心移到原点。法线、三角面和象牙色材质原样复制，顶点没有平滑、减面或重塑。步骤在 `tools/extract_fibula_glb.py`。
+
+全身模型里，左腓骨和右腓骨（FJ6460，BP23268，FMA24480）的点击都指向 `lessons/39-fibula.html`。锁骨、肩胛骨仍进入各自的课。股骨、髋骨、髌骨、胫骨、骶骨和其他骨头的点击没有改。这个 GLB 按 CC BY 4.0 再分发，署名与全身骨骼相同。
+
 Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 标志，并写明详细以归档站许诺为准。该页要求同时标注：
 
 > BodyParts3D, Copyright 2008 ライフサイエンス統合データベースセンター licensed by CC 表示-継承 2.1 日本
@@ -70,6 +76,18 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - anterior view](https://commons.wikimedia.org/wiki/File:Scapula_-_anterior_view.png)
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
+- [Fibula - anterior view](https://commons.wikimedia.org/wiki/File:Fibula_-_anterior_view.png)
+- [Fibula - animation](https://commons.wikimedia.org/wiki/File:Fibula_-_animation.gif)
+- [Left fibula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_fibula_-_close-up_-_animation.gif)
+
+第 39 课腓骨同样使用这一来源。右腓骨 FMA24480，左腓骨 FMA24481（FMA24479 是不带左右的 fibula）。位置图是全身前面，红色为左右腓骨。特写是同一组骨头，骨架半透明，胫骨、髌骨、距骨半透明，便于看清腓骨头、外踝和胫骨的关系。中文标题、图例和页脚署名为本课所加：
+
+- `media/fibula-locator.png`：全身前面
+- `media/fibula-closeup.png`：腓骨特写，骨架半透明
+- `media/fibula-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/fibula-rotate-closeup.mp4`：腓骨特写旋转，骨架半透明，已转成 H.264
+
+课页里的位置图、特写和两则短视频是在 Anatomography 画面上加了中文标题和图例；原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。
 
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
@@ -83,6 +101,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray258](https://commons.wikimedia.org/wiki/File:Gray258.png) 右小腿骨前面，第 39 课腓骨细部图（`media/gray258.png`）
+- [Gray259](https://commons.wikimedia.org/wiki/File:Gray259.png) 右小腿骨后面，第 39 课腓骨细部图（`media/gray259.png`）
 
 ## 页面上的三维查看器
 
@@ -94,4 +114,4 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 
 ## 页面文字
 
-因使用了 CC BY-SA 2.1 JP 的影像，本仓库中的讲解文字与页面编排亦按 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 共享。上面两个 GLB 文件单独适用 CC BY 4.0。
+因使用了 CC BY-SA 2.1 JP 的影像，本仓库中的讲解文字与页面编排亦按 [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en) 共享。锁骨、肩胛骨、腓骨的单块 GLB，以及全身骨骼和肩带 GLB，单独适用 CC BY 4.0。

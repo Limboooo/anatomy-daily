@@ -491,7 +491,7 @@
     "bp": "BP24067",
     "fma": "FMA24481",
     "sha256": "e1e1933ab881746068fedb3bed366819df230e3e3f2566db5b51b82b4501d9c5",
-    "lesson": "",
+    "lesson": "lessons/39-fibula.html",
     "vertices": 599
   },
   {
@@ -1822,7 +1822,7 @@
     "bp": "BP23268",
     "fma": "FMA24480",
     "sha256": "42e61c48b87f3e89da39e835465af0f2d57211b955d0c3416f635ce94b2ad8e8",
-    "lesson": "",
+    "lesson": "lessons/39-fibula.html",
     "vertices": 585
   },
   {
