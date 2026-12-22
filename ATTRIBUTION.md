@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 40 课大腿内收肌群同样使用这一来源。内收肌群由左右耻骨肌 FMA22450/FMA22451、左右长收肌 FMA22456/FMA22457、左右短收肌 FMA22452/FMA22454、左右大收肌 FMA22459/FMA22460、左右股薄肌 FMA43883/FMA43884 组成标红。位置图是全身前面，红色为左右大腿内收肌群。特写是同一组肌肉，骨架半透明，髋骨、股骨、胫骨和腓骨半透明，便于看清这组肌肉铺在大腿内侧、股薄肌的细腱绕到膝盖内侧。中文标题、图例和页脚署名为本课所加：
+
+- `media/adductors-locator.png`：全身前面
+- `media/adductors-closeup.png`：大腿内收肌群特写，骨架半透明
+- `media/adductors-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/adductors-rotate-closeup.mp4`：大腿内收肌群特写旋转，骨架半透明，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray430](https://commons.wikimedia.org/wiki/File:Gray430.png) 大腿前面和内侧浅层，第 40 课大腿内收肌群细部图（`media/gray430.png`）
+- [Gray433](https://commons.wikimedia.org/wiki/File:Gray433.png) 大腿内侧深层，第 40 课大腿内收肌群细部图（`media/gray433.png`）
 
 ## 页面上的三维查看器
 
