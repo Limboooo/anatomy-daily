@@ -10,13 +10,26 @@
     #shape .media img[src*="gray430"],
     #shape .media img[src*="gray433"] {
       width: auto;
-      max-width: min(100%, 22rem);
+      max-width: min(100%, 28rem);
       margin-inline: auto;
     }
-    dialog.lb img {
-      width: auto;
-      max-width: 100%;
-      max-height: calc(96vh - 3.2rem);
+    #media video {
+      aspect-ratio: 960 / 640;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      background: #1c1915;
+    }
+    dialog.lb {
+      max-height: 96vh;
+      overflow: auto;
+    }
+    dialog.lb img[src*="gray430"],
+    dialog.lb img[src*="gray433"] {
+      width: min(92vw, 36rem);
+      max-width: none;
+      max-height: none;
+      height: auto;
       margin-inline: auto;
     }
   </style>
