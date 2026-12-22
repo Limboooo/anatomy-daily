@@ -77,6 +77,7 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - `media/adductors-closeup.png`：大腿内收肌群特写，骨架半透明
 - `media/adductors-rotate-body.mp4`：全身旋转，已转成 H.264
 - `media/adductors-rotate-closeup.mp4`：大腿内收肌群特写旋转，骨架半透明，已转成 H.264
+- `media/adductors-rotate-body.png`、`media/adductors-rotate-closeup.png`：从上述转动短视频抽出的首帧，用作网页播放器封面
 
 这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
 

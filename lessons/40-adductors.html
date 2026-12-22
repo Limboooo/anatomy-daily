@@ -9,8 +9,7 @@
   <style>
     #shape .media img[src*="gray430"],
     #shape .media img[src*="gray433"] {
-      width: auto;
-      max-width: min(100%, 28rem);
+      width: min(100%, 32rem);
       margin-inline: auto;
     }
     #media video {
@@ -115,14 +114,14 @@
       <h2>转动短视频和 PDF</h2>
       <p>全身转动，看大腿内收肌群在骨架里的位置。红色那两片就是。</p>
       <div class="media">
-        <video controls playsinline preload="metadata" poster="../media/adductors-locator.png" title="大腿内收肌群全身转动">
+        <video controls playsinline preload="metadata" poster="../media/adductors-rotate-body.png" title="大腿内收肌群全身转动">
           <source src="../media/adductors-rotate-body.mp4" type="video/mp4">
         </video>
       </div>
       <p class="cap">Anatomography / BodyParts3D 全身旋转，已转成 H.264。CC BY-SA 2.1 JP。红色为左右大腿内收肌群。</p>
       <p>特写转一圈。骨架半透明，髋骨、股骨、胫骨和腓骨半透明，便于看清这组肌肉和相邻骨头的关系。</p>
       <div class="media">
-        <video controls playsinline preload="metadata" poster="../media/adductors-closeup.png" title="大腿内收肌群特写转动">
+        <video controls playsinline preload="metadata" poster="../media/adductors-rotate-closeup.png" title="大腿内收肌群特写转动">
           <source src="../media/adductors-rotate-closeup.mp4" type="video/mp4">
         </video>
       </div>
@@ -155,5 +154,22 @@
     <form method="dialog"><button type="submit">关闭</button></form>
   </dialog>
   <script src="../js/app.js"></script>
+  <script>
+    (function () {
+      const dialog = document.querySelector("dialog.lb");
+      if (!dialog) return;
+      const img = dialog.querySelector("img");
+      function showTop() {
+        dialog.scrollTop = 0;
+      }
+      document.querySelectorAll("button.shot").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          showTop();
+          requestAnimationFrame(showTop);
+          if (img) img.addEventListener("load", showTop, { once: true });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
