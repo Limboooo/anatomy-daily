@@ -71,6 +71,15 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Scapula - animation](https://commons.wikimedia.org/wiki/File:Scapula_-_animation.gif)
 - [Left scapula - close-up - animation](https://commons.wikimedia.org/wiki/File:Left_scapula_-_close-up_-_animation.gif)
 
+第 41 课阔筋膜张肌与髂胫束同样使用这一来源。左右阔筋膜张肌 FMA22425/FMA22426 标红，左右髂胫束 FMA58776/FMA58777 标橙。位置图是全身前面。特写是同一组结构，骨架半透明，便于看清阔筋膜张肌在髋的前外侧、髂胫束沿大腿外侧向下。这套模型的髂胫束比 Gray 图谱上的窄带更宽，细部以 Gray 标注为准。中文标题、图例和页脚署名为本课所加：
+
+- `media/tfl-itb-locator.png`：全身前面
+- `media/tfl-itb-closeup.png`：阔筋膜张肌与髂胫束特写，骨架半透明
+- `media/tfl-itb-rotate-body.mp4`：全身旋转，已转成 H.264
+- `media/tfl-itb-rotate-closeup.mp4`：特写旋转，骨架半透明，已转成 H.264
+
+这些静帧和转动没有单独的维基共享资源文件名可引，原渲染来自 Anatomography / BodyParts3D，许可仍是 CC BY-SA 2.1 JP。中文标题、图例和说明为本课所加。
+
 位置图上的中文标注为本课所加。转动 GIF 已转成 H.264 MP4，便于在网页和微信中播放。
 
 ## 格雷氏解剖学（1918）
@@ -83,6 +92,8 @@ Anatomography 查看器页面仍显示较早的 [CC BY-SA 2.1 JP](https://creati
 - [Gray201](https://commons.wikimedia.org/wiki/File:Gray201.png) 胸锁关节
 - [Gray202](https://commons.wikimedia.org/wiki/File:Gray202.png) 左肩胛骨肋面
 - [Gray203](https://commons.wikimedia.org/wiki/File:Gray203.png) 左肩胛骨背面
+- [Gray430](https://commons.wikimedia.org/wiki/File:Gray430.png) 大腿前面，外侧上方可见阔筋膜张肌，第 41 课细部图（`media/gray430.png`）
+- [Gray434](https://commons.wikimedia.org/wiki/File:Gray434.png) 臀部和大腿后面，外侧可见髂胫束，第 41 课细部图（`media/gray434.png`）
 
 ## 页面上的三维查看器
 
